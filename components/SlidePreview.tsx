@@ -128,7 +128,7 @@ const SlidePreview: React.FC<SlidePreviewProps> = ({ content, design, isActive }
           </div>
         </main>
 
-        <footer className="poster-footer" style={{ backgroundColor: design.primaryColor + '15', borderTop: `2px solid ${design.primaryColor}30` }}>
+        <footer className="poster-footer" style={{ backgroundColor: design.primaryColor + '12', borderTop: `2px solid ${design.primaryColor}25` }}>
           <span className="poster-footer-left" style={{ color: design.primaryColor }}>@al_investor</span>
           <span className="poster-footer-right" style={{ color: design.primaryColor }}>منصة المستثمر</span>
         </footer>

@@ -329,6 +329,9 @@ body {
   overflow: hidden;
   display: flex;
   flex-direction: column;
+  box-sizing: border-box;
+  /* Reserve bottom space for the absolute footer */
+  padding-bottom: 48px;
 }
 
 .slide-shadow {
@@ -434,6 +437,7 @@ body {
 
 .poster-main {
   padding: 0 2rem;
+  padding-bottom: 1rem;
   margin-top: 0.5rem;
   display: flex;
   flex-direction: column;
@@ -450,6 +454,7 @@ body {
   background-color: rgba(255, 255, 255, 0.8);
   backdrop-filter: blur(4px);
   box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  margin-top: -5px;
 }
 
 .poster-benefits-header {
