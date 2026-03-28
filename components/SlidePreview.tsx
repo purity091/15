@@ -113,24 +113,11 @@ const SlidePreview: React.FC<SlidePreviewProps> = ({ content, design, isActive }
             </div>
           </div>
 
-          <div className="poster-requirements" style={{ backgroundColor: `${design.primaryColor}08` }}>
-            <h3 className="poster-requirements-header" style={{ color: design.primaryColor, borderColor: `${design.primaryColor}20` }}>
-              {content.requirementsHeader}
-            </h3>
-            <ul className="poster-requirements-list">
-              {content.requirements.slice(0, 6).map((req, idx) => (
-                <li key={idx} className="poster-requirement-item" style={{ color: design.textColor }}>
-                  <span className="poster-dot" style={{ backgroundColor: design.secondaryColor }}></span>
-                  {req}
-                </li>
-              ))}
-            </ul>
-          </div>
         </main>
 
-        <footer className="poster-footer" style={{ backgroundColor: design.primaryColor + '12', borderTop: `2px solid ${design.primaryColor}25` }}>
-          <span className="poster-footer-left" style={{ color: design.primaryColor }}>@al_investor</span>
-          <span className="poster-footer-right" style={{ color: design.primaryColor }}>منصة المستثمر</span>
+        <footer className="poster-footer" style={{ backgroundColor: `${design.primaryColor}15`, borderTop: `2px solid ${design.primaryColor}25` }}>
+          <span className="poster-footer-right" style={{ color: design.primaryColor, fontWeight: 900 }}>منصة المستثمر الاقتصادية</span>
+          <span className="poster-footer-left" style={{ color: design.primaryColor }}>al-investor.com</span>
         </footer>
       </div>
     </div>
